@@ -1,0 +1,6 @@
+{
+  "chosen": "tfidf",
+  "tfidf_macro_f1": 0.9500499548438923,
+  "mlp_macro_f1": null,
+  "rule": "MLP only if macro-F1 > TF-IDF + 0.01"
+}

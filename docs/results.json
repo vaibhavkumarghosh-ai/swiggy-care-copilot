@@ -1,0 +1,24 @@
+{
+  "api": {
+    "agreement_max_diff": 0.0,
+    "batch_ms_per_order": 0.0223,
+    "predict_batch_total_ms": 89.0,
+    "predict_one_ms": 22.635
+  },
+  "modelling": {
+    "champion": "Tuned XGBoost",
+    "cv_avg_precision": 0.4093,
+    "test_f1": 0.3878,
+    "test_precision": 0.3423,
+    "test_recall": 0.4471,
+    "test_roc_auc": 0.7869,
+    "threshold": 0.2,
+    "total_cost_inr": 6735,
+    "untuned_best": "Logistic regression"
+  },
+  "text": {
+    "chosen": "tfidf",
+    "mlp_macro_f1": null,
+    "tfidf_macro_f1": 0.95
+  }
+}
